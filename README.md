@@ -1,51 +1,31 @@
-# Crude Oil Hedging Policy for Indian Oil Marketing Companies
+# Regime-conditional crude hedging for Indian refiners
 
-**A 39-Year Analysis of Brent–INR Exposure and Hedging Strategy for Indian Crude Imports**
+Preprint: **Sharpe Invariance of Static Hedge Ratios and Regime-Conditional Crude Hedging: Evidence from Indian Refiners** (June 2026)
 
-📄 **Published on Zenodo:** [doi.org/10.5281/zenodo.20664513](https://doi.org/10.5281/zenodo.20664513)  
-📋 **Status:** Journal manuscript under peer review
+- Paper: [doi.org/10.5281/zenodo.20664513](https://doi.org/10.5281/zenodo.20664513), also in this repository as `JFM_Preprint_Mishra_Zenodo.pdf`
+- Data and code: [doi.org/10.7910/DVN/DXY8CY](https://doi.org/10.7910/DVN/DXY8CY)
 
----
+## What it asks
 
-## Overview
+What hedging policy should a large Indian refiner follow for Brent crude priced in rupees? The paper backtests nine policies over 192 months, 2010 to 2025.
 
-Indian Oil Marketing Companies (IOCs) — IOCL, BPCL, and HPCL — are exposed to two compounding sources of risk on every barrel of crude imported: the international price of crude oil (Brent) and the INR/USD exchange rate. Despite importing over 88% of its crude requirements, India has no formal, systematic hedging framework for this dual exposure.
+## What it finds
 
-This paper analyses 39 years of Brent crude price and INR/USD exchange rate data to:
-- Quantify the magnitude and volatility of India's aggregate crude import cost exposure
-- Evaluate conventional and dynamic hedging strategies across different market regimes
-- Develop policy recommendations for Indian OMCs and the Ministry of Petroleum & Natural Gas (MoPNG)
+- Every constant hedge ratio gives the same savings-Sharpe ratio. Choosing between static hedges changes the scale of the result, not its risk-adjusted quality.
+- Hedging more in calm markets raises the savings-Sharpe ratio from 0.092 to 0.114, using a classifier that does not look ahead.
+- A full-sample Markov classifier reaches 0.182, but the gain disappears when the model is re-estimated month by month.
+- The evidence is weak: bootstrap intervals include zero, and the edge reversed after 2020. The paper recommends only conservatively sized regime-conditional hedging.
 
----
+## Related paper
 
-## Key Findings
+[Forecast Accuracy at Monthly Horizons in the Brent-INR Series](https://ssrn.com/abstract=6852221) compares seven forecasting models on the same price series. Data: [doi.org/10.7910/DVN/Y1QL6X](https://doi.org/10.7910/DVN/Y1QL6X)
 
-- India's unhedged crude import bill exhibits significantly higher volatility than either Brent or INR/USD in isolation, due to compounding exposure effects
-- Static hedge ratios consistently underperform regime-conditioned dynamic strategies across the 39-year sample period
-- Geopolitical stress periods (Gulf War, post-Ukraine, COVID supply shocks) represent the highest-cost windows for unhedged Indian OMCs
-- A structured hedging framework could materially reduce under-recovery risk for Indian refiners
+## How the work was done
 
----
+The heavier statistical modelling in my papers was done with analytical support, including AI tools that several of the papers disclose. This preprint names Claude as a coding and drafting aid.
 
-## Methodology
+## Cite as
 
-- **Data:** 39 years of monthly Brent crude prices (USD/bbl) and INR/USD exchange rates (1985–2024)
-- **Sources:** EIA, World Bank Pink Sheet, RBI DBIE database, PPAC
-- **Approach:** Time series analysis, hedge ratio optimisation, regime-based conditional analysis
-- **Tools:** Python (pandas, statsmodels, matplotlib)
+Mishra, A. (2026). *Sharpe Invariance of Static Hedge Ratios and Regime-Conditional Crude Hedging: Evidence from Indian Refiners*. Zenodo. https://doi.org/10.5281/zenodo.20664513
 
----
-
-## Read the Full Paper
-
-📥 [Download from Zenodo](https://doi.org/10.5281/zenodo.20664513)
-
-*Cite as: Mishra, A. K. (2024). Crude Oil Hedging Policy for Indian Oil Marketing Companies. Zenodo. https://doi.org/10.5281/zenodo.20664513*
-
----
-
-## Author
-
-**Adesh Kumar Mishra**  
-Petroleum Engineer (IIT-ISM Dhanbad) | XLRI Jamshedpur (MBA)  
-[LinkedIn](https://linkedin.com/in/adesh-kumar-m-943271a4) | adeshmishra52@gmail.com
+Adesh Mishra, XLRI – Xavier School of Management, Jamshedpur
